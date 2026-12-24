@@ -1,0 +1,406 @@
+{
+ "bomFormat": "CycloneDX",
+ "components": [
+  {
+   "bom-ref": "e5d7b18a5b9dca241a74695f3275fa4c895a9dadc72b3d8df5fa9d1083c9b83e",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "e5d7b18a5b9dca241a74695f3275fa4c895a9dadc72b3d8df5fa9d1083c9b83e"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause AND BSD-2-Clause AND MIT AND Apache-2.0 AND PSF-2.0 AND CC-BY-2.0 AND CC-BY-NC-SA-4.0 AND CC0-1.0 AND GPL-3.0-or-later WITH GCC-exception-3.1"
+    }
+   ],
+   "name": "scikit_learn-1.9.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+   "properties": [
+    {
+     "name": "planeon:size",
+     "value": "9166043"
+    },
+    {
+     "name": "planeon:mirrorObject",
+     "value": "sha256/e5d7b18a5b9dca241a74695f3275fa4c895a9dadc72b3d8df5fa9d1083c9b83e"
+    },
+    {
+     "name": "planeon:uploadTime",
+     "value": "2026-09-10T18:32:49.343566Z"
+    }
+   ],
+   "purl": "pkg:pypi/scikit-learn@1.9.1",
+   "type": "library",
+   "version": "1.9.1"
+  },
+  {
+   "bom-ref": "30cac34803d1776c14b336ae945e48ef28debfc339215acde1cc04b963ed3f7b",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "30cac34803d1776c14b336ae945e48ef28debfc339215acde1cc04b963ed3f7b"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "Apache-2.0"
+    }
+   ],
+   "name": "skl2onnx-1.20.0-py3-none-any.whl",
+   "properties": [
+    {
+     "name": "planeon:size",
+     "value": "317169"
+    },
+    {
+     "name": "planeon:mirrorObject",
+     "value": "sha256/30cac34803d1776c14b336ae945e48ef28debfc339215acde1cc04b963ed3f7b"
+    },
+    {
+     "name": "planeon:uploadTime",
+     "value": "2026-01-30T10:52:05.824437Z"
+    }
+   ],
+   "purl": "pkg:pypi/skl2onnx@1.20.0",
+   "type": "library",
+   "version": "1.20.0"
+  },
+  {
+   "bom-ref": "fbde6962867ee75b48b0ee29b2b9372ec5d617799dbaf38e82dc0596f2f7738a",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "fbde6962867ee75b48b0ee29b2b9372ec5d617799dbaf38e82dc0596f2f7738a"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause AND BSD-2-Clause AND BSD-3-Clause-Open-MPI AND 0BSD AND MIT AND Zlib AND CC0-1.0 AND GPL-3.0-or-later WITH GCC-exception-3.1 AND LGPL-2.1-or-later"
+    }
+   ],
+   "name": "numpy-2.5.4-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+   "properties": [
+    {
+     "name": "planeon:size",
+     "value": "16727283"
+    },
+    {
+     "name": "planeon:mirrorObject",
+     "value": "sha256/fbde6962867ee75b48b0ee29b2b9372ec5d617799dbaf38e82dc0596f2f7738a"
+    },
+    {
+     "name": "planeon:uploadTime",
+     "value": "2026-10-10T20:02:53.186780Z"
+    }
+   ],
+   "purl": "pkg:pypi/numpy@2.5.4",
+   "type": "library",
+   "version": "2.5.4"
+  },
+  {
+   "bom-ref": "f55fa87b6c612ecd6b058f167c53231b1d14e412efe361d3d6e38b3631c73218",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "f55fa87b6c612ecd6b058f167c53231b1d14e412efe361d3d6e38b3631c73218"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause AND BSD-3-Clause-Open-MPI AND GPL-3.0-or-later WITH GCC-exception-3.1 AND LGPL-2.1-or-later"
+    }
+   ],
+   "name": "scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+   "properties": [
+    {
+     "name": "planeon:size",
+     "value": "35344199"
+    },
+    {
+     "name": "planeon:mirrorObject",
+     "value": "sha256/f55fa87b6c612ecd6b058f167c53231b1d14e412efe361d3d6e38b3631c73218"
+    },
+    {
+     "name": "planeon:uploadTime",
+     "value": "2026-08-21T23:24:07.844164Z"
+    }
+   ],
+   "purl": "pkg:pypi/scipy@1.18.1",
+   "type": "library",
+   "version": "1.18.1"
+  },
+  {
+   "bom-ref": "3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause"
+    }
+   ],
+   "name": "joblib-1.6.0-py3-none-any.whl",
+   "properties": [
+    {
+     "name": "planeon:size",
+     "value": "306115"
+    },
+    {
+     "name": "planeon:mirrorObject",
+     "value": "sha256/3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba"
+    },
+    {
+     "name": "planeon:uploadTime",
+     "value": "2026-08-31T09:39:02.298565Z"
+    }
+   ],
+   "purl": "pkg:pypi/joblib@1.6.0",
+   "type": "library",
+   "version": "1.6.0"
+  },
+  {
+   "bom-ref": "1f69d6385ec30e2fa6e1fdeb37c562ecabd0f713f6f3e3b58a668c5c9df9567f",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "1f69d6385ec30e2fa6e1fdeb37c562ecabd0f713f6f3e3b58a668c5c9df9567f"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "name": "narwhals-2.28.0-py3-none-any.whl",
+   "properties": [
+    {
+     "name": "planeon:size",
+     "value": "490591"
+    },
+    {
+     "name": "planeon:mirrorObject",
+     "value": "sha256/1f69d6385ec30e2fa6e1fdeb37c562ecabd0f713f6f3e3b58a668c5c9df9567f"
+    },
+    {
+     "name": "planeon:uploadTime",
+     "value": "2026-10-27T12:19:31.649735Z"
+    }
+   ],
+   "purl": "pkg:pypi/narwhals@2.28.0",
+   "type": "library",
+   "version": "2.28.0"
+  },
+  {
+   "bom-ref": "f1b49c82704d50f13ffae019c727b0fa4f6791a58f48f06a09c45face1be66da",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "f1b49c82704d50f13ffae019c727b0fa4f6791a58f48f06a09c45face1be66da"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause"
+    }
+   ],
+   "name": "threadpoolctl-3.8.0-py3-none-any.whl",
+   "properties": [
+    {
+     "name": "planeon:size",
+     "value": "32091"
+    },
+    {
+     "name": "planeon:mirrorObject",
+     "value": "sha256/f1b49c82704d50f13ffae019c727b0fa4f6791a58f48f06a09c45face1be66da"
+    },
+    {
+     "name": "planeon:uploadTime",
+     "value": "2026-11-05T11:08:49.773212Z"
+    }
+   ],
+   "purl": "pkg:pypi/threadpoolctl@3.8.0",
+   "type": "library",
+   "version": "3.8.0"
+  },
+  {
+   "bom-ref": "7abf381d278f31ac62487fddedc9dd42da842dce94d5d43536836ee3efdf4a2b",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "7abf381d278f31ac62487fddedc9dd42da842dce94d5d43536836ee3efdf4a2b"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "Apache-2.0"
+    }
+   ],
+   "name": "onnx-1.23.2-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+   "properties": [
+    {
+     "name": "planeon:size",
+     "value": "8881633"
+    },
+    {
+     "name": "planeon:mirrorObject",
+     "value": "sha256/7abf381d278f31ac62487fddedc9dd42da842dce94d5d43536836ee3efdf4a2b"
+    },
+    {
+     "name": "planeon:uploadTime",
+     "value": "2026-10-06T04:25:38.868160Z"
+    }
+   ],
+   "purl": "pkg:pypi/onnx@1.23.2",
+   "type": "library",
+   "version": "1.23.2"
+  },
+  {
+   "bom-ref": "9acb47f6afd73f60dc1df93bb801b472f05ff42fa6c84167d25cb206be1fbf4a",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "9acb47f6afd73f60dc1df93bb801b472f05ff42fa6c84167d25cb206be1fbf4a"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause"
+    }
+   ],
+   "name": "cloudpickle-3.1.2-py3-none-any.whl",
+   "properties": [
+    {
+     "name": "planeon:size",
+     "value": "22228"
+    },
+    {
+     "name": "planeon:mirrorObject",
+     "value": "sha256/9acb47f6afd73f60dc1df93bb801b472f05ff42fa6c84167d25cb206be1fbf4a"
+    },
+    {
+     "name": "planeon:uploadTime",
+     "value": "2025-11-03T09:25:25.534602Z"
+    }
+   ],
+   "purl": "pkg:pypi/cloudpickle@3.1.2",
+   "type": "library",
+   "version": "3.1.2"
+  },
+  {
+   "bom-ref": "89f23aa53c24553a2416fd4fd1ec06f74fa42b14b546d8883128813f775bbfd2",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "89f23aa53c24553a2416fd4fd1ec06f74fa42b14b546d8883128813f775bbfd2"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause"
+    }
+   ],
+   "name": "protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl",
+   "properties": [
+    {
+     "name": "planeon:size",
+     "value": "343223"
+    },
+    {
+     "name": "planeon:mirrorObject",
+     "value": "sha256/89f23aa53c24553a2416fd4fd1ec06f74fa42b14b546d8883128813f775bbfd2"
+    },
+    {
+     "name": "planeon:uploadTime",
+     "value": "2026-09-17T20:07:54.931655Z"
+    }
+   ],
+   "purl": "pkg:pypi/protobuf@7.36.2",
+   "type": "library",
+   "version": "7.36.2"
+  },
+  {
+   "bom-ref": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "PSF-2.0"
+    }
+   ],
+   "name": "typing_extensions-4.16.0-py3-none-any.whl",
+   "properties": [
+    {
+     "name": "planeon:size",
+     "value": "45571"
+    },
+    {
+     "name": "planeon:mirrorObject",
+     "value": "sha256/481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+    },
+    {
+     "name": "planeon:uploadTime",
+     "value": "2026-07-02T08:40:04.659120Z"
+    }
+   ],
+   "purl": "pkg:pypi/typing-extensions@4.16.0",
+   "type": "library",
+   "version": "4.16.0"
+  },
+  {
+   "bom-ref": "3b4a480aa8fd54a1805b8ac10f3f91763926a74f73c0c364c10f9231854f4170",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "3b4a480aa8fd54a1805b8ac10f3f91763926a74f73c0c364c10f9231854f4170"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "Apache-2.0"
+    }
+   ],
+   "name": "ml_dtypes-0.6.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+   "properties": [
+    {
+     "name": "planeon:size",
+     "value": "409890"
+    },
+    {
+     "name": "planeon:mirrorObject",
+     "value": "sha256/3b4a480aa8fd54a1805b8ac10f3f91763926a74f73c0c364c10f9231854f4170"
+    },
+    {
+     "name": "planeon:uploadTime",
+     "value": "2026-08-13T14:14:04.248578Z"
+    }
+   ],
+   "purl": "pkg:pypi/ml-dtypes@0.6.0",
+   "type": "library",
+   "version": "0.6.0"
+  }
+ ],
+ "metadata": {
+  "component": {
+   "name": "planeon.sklearn",
+   "type": "library",
+   "version": "1.9.1"
+  },
+  "properties": [
+   {
+    "name": "planeon:platform",
+    "value": "linux/amd64"
+   }
+  ],
+  "timestamp": "2026-11-20T17:21:42Z"
+ },
+ "serialNumber": "urn:uuid:be009dd9-294d-5bde-b32e-8ea70fb88f5b",
+ "specVersion": "1.6",
+ "version": 1
+}

@@ -1,0 +1,410 @@
+{
+ "closure": [
+  {
+   "bundledNoticeFiles": [
+    {
+     "member": "onnxruntime/LICENSE",
+     "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c",
+     "size": 1073
+    },
+    {
+     "member": "onnxruntime/ThirdPartyNotices.txt",
+     "sha256": "d8696258afcf9df7827a5e01d6b6d55ee9b461b4e82020f5f48242deb9cc2270",
+     "size": 334795
+    }
+   ],
+   "fileName": "onnxruntime-1.32.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+   "generation": "1795195308761253",
+   "kind": "wheel",
+   "licence": {
+    "basis": "derived: the wheel METADATA License 'MIT License' and its licence classifier, widened by (1) the Apache-2.0 headers of 11 Python members under onnxruntime/quantization/neural_compressor and onnxruntime/transformers, (2) the parts that left names, build paths or other code marks in onnxruntime/capi/libonnxruntime.so.1.32.0 and whose terms stand in onnxruntime/ThirdPartyNotices.txt: abseil, onnx, flatbuffers, Mbed TLS and cpp_client_telemetry Apache-2.0; protobuf and re2 BSD-3-Clause; cpuinfo BSD-2-Clause; Boost (mp11) BSL-1.0; zlib Zlib (seen by its inflate error texts and CRC-32 table, not by name); Eigen MPL-2.0; curl curl; nlohmann/json, SafeInt and GSL MIT; the Python extension module beside the library holds the same parts and also pybind11 BSD-3-Clause and DLPack Apache-2.0; and (3) the part of GCC's C++ runtime library (libstdc++) that is linked in statically, GPL-3.0-or-later WITH GCC-exception-3.1, seen in both compiled files by libstdc++-v3 source paths of a GCC 14.2.1 build and named in onnxruntime/Privacy.md; the wheel carries no text of these terms, and the identifier is the one that numpy's LICENSE.txt gives another library of the GCC runtime",
+    "derived": true,
+    "expression": "MIT AND Apache-2.0 AND BSD-3-Clause AND BSD-2-Clause AND BSL-1.0 AND Zlib AND GPL-3.0-or-later WITH GCC-exception-3.1 AND MPL-2.0 AND curl",
+    "files": [
+     {
+      "member": "onnxruntime/LICENSE",
+      "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c",
+      "size": 1073
+     }
+    ]
+   },
+   "mirror": "CREATED",
+   "mirrorObject": "sha256/99e1074c4b2197accd5073052a465361be17b89c093b8ffb6e6bd8f986c52df8",
+   "package": "onnxruntime",
+   "purl": "pkg:pypi/onnxruntime@1.32.0",
+   "requires": [
+    {
+     "met": true,
+     "package": "flatbuffers",
+     "pinned": "25.12.19",
+     "requirement": "flatbuffers"
+    },
+    {
+     "met": true,
+     "package": "numpy",
+     "pinned": "2.5.4",
+     "requirement": "numpy>=1.21.6"
+    },
+    {
+     "met": true,
+     "package": "packaging",
+     "pinned": "26.3",
+     "requirement": "packaging"
+    },
+    {
+     "met": true,
+     "package": "protobuf",
+     "pinned": "7.36.2",
+     "requirement": "protobuf>=4.25.8"
+    }
+   ],
+   "sha256": "99e1074c4b2197accd5073052a465361be17b89c093b8ffb6e6bd8f986c52df8",
+   "size": 27780211,
+   "uploadTime": "2026-11-13T11:06:19.734526Z",
+   "version": "1.32.0"
+  },
+  {
+   "fileName": "flatbuffers-25.12.19-py2.py3-none-any.whl",
+   "generation": "1795195308852061",
+   "kind": "wheel",
+   "licence": {
+    "basis": "derived from wheel METADATA License 'Apache 2.0' and its licence classifier and the hashed licence files",
+    "derived": true,
+    "expression": "Apache-2.0",
+    "files": []
+   },
+   "mirror": "CREATED",
+   "mirrorObject": "sha256/7634f50c427838bb021c2d66a3d1168e9d199b0607e6329399f04846d42e20b4",
+   "package": "flatbuffers",
+   "purl": "pkg:pypi/flatbuffers@25.12.19",
+   "requires": [],
+   "sha256": "7634f50c427838bb021c2d66a3d1168e9d199b0607e6329399f04846d42e20b4",
+   "size": 26661,
+   "uploadTime": "2025-12-19T23:16:13.622515Z",
+   "version": "25.12.19"
+  },
+  {
+   "bundledNoticeFiles": [
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/LICENSE.txt",
+     "sha256": "4860083caa0de2ac3292ca98bd074bd8f45d8b32624e37b1e70a240bff61e488",
+     "size": 46794
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+     "sha256": "fbc539f47d0cf83bc61378080fb873d5c14630126cacbfe754035c3926daa5ec",
+     "size": 1018
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+     "sha256": "3f2c1ffa76383a55ae0aac01c9737cd70050dff63e1f026694fbe9d662573c98",
+     "size": 690
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+     "sha256": "e340270d4f64384569a91d546acb5b094d69ce47f0c015db77abb74dc6f815af",
+     "size": 20785
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+     "sha256": "f7b14309e5f54e5022b26448eefd419988ada2aec01d3c1162d84a0ea8f21f2c",
+     "size": 1414
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+     "sha256": "211e7d737d6179a08f791ebb0a99897ce7cd2457410c542876d125576edfe910",
+     "size": 1514
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+     "sha256": "c17011467b4fe6e20fbfbeda4df09e58c2bca5480a063e55735a4000a379aad9",
+     "size": 1543
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+     "sha256": "a85ca13fdf90160b64a0698215868c13b74d835ad0a4e2ba44713b8c5058a056",
+     "size": 1498
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+     "sha256": "a14cc25e10d40a3aa705b7de2fb764a6535d8ee9b2db4e1724900585457dfd55",
+     "size": 2266
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/ma/LICENSE",
+     "sha256": "05f3b88351988ecfad10abe92c0c50e5875c6452d5009a0084cc291551ffcca6",
+     "size": 1593
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/random/LICENSE.md",
+     "sha256": "103166b62b80443afb9eb3488e052ea06be0cff566b908f199e561fde49af19f",
+     "size": 3511
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+     "sha256": "469778be8f33d54e1bcaab28c281cc472916d2d273f835e55bc487d30503face",
+     "size": 2745
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+     "sha256": "0e111337b25494a773106695f0e799f642b8567aaacca4f116a74a8177179156",
+     "size": 2926
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+     "sha256": "e7d4f4fb20358f314210a892ae17351e04993813646f697ec387385ca2a36918",
+     "size": 1154
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+     "sha256": "6f5828a57223d4cc7f8ea505a2623e7b978b242752c1515e355f46ba2cec1800",
+     "size": 1509
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+     "sha256": "9d4098846018319cd68e228ee6220361787f73bccbf00237a85e4fc9621b998f",
+     "size": 1226
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+     "sha256": "268b0ca06759d31ea3ca68dd35f20e877916e927b1c2a835e4592a3c4354b1f9",
+     "size": 332
+    },
+    {
+     "member": "numpy/_core/include/numpy/random/LICENSE.txt",
+     "sha256": "fbc539f47d0cf83bc61378080fb873d5c14630126cacbfe754035c3926daa5ec",
+     "size": 1018
+    },
+    {
+     "member": "numpy/ma/LICENSE",
+     "sha256": "05f3b88351988ecfad10abe92c0c50e5875c6452d5009a0084cc291551ffcca6",
+     "size": 1593
+    },
+    {
+     "member": "numpy/random/LICENSE.md",
+     "sha256": "103166b62b80443afb9eb3488e052ea06be0cff566b908f199e561fde49af19f",
+     "size": 3511
+    }
+   ],
+   "fileName": "numpy-2.5.4-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+   "generation": "1795195307270305",
+   "kind": "wheel",
+   "licence": {
+    "basis": "derived: the wheel METADATA License-Expression 'BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0', widened by what this wheel holds: its numpy-2.5.4.dist-info/licenses/LICENSE.txt (46,794 B, sha256 4860083caa0de2ac3292ca98bd074bd8f45d8b32624e37b1e70a240bff61e488) says by its 'License:' fields that this binary distribution bundles OpenBLAS BSD-3-Clause, LAPACK (inside OpenBLAS) BSD-3-Clause-Open-MPI, GCC runtime library (libgfortran) GPL-3.0-or-later WITH GCC-exception-3.1, libquadmath LGPL-2.1-or-later; and its member numpy/_utils/_pep440.py carries a BSD-2-Clause header",
+    "derived": true,
+    "expression": "BSD-3-Clause AND BSD-2-Clause AND BSD-3-Clause-Open-MPI AND 0BSD AND MIT AND Zlib AND CC0-1.0 AND GPL-3.0-or-later WITH GCC-exception-3.1 AND LGPL-2.1-or-later",
+    "files": [
+     {
+      "member": "numpy/_core/include/numpy/random/LICENSE.txt",
+      "sha256": "fbc539f47d0cf83bc61378080fb873d5c14630126cacbfe754035c3926daa5ec",
+      "size": 1018
+     },
+     {
+      "member": "numpy/ma/LICENSE",
+      "sha256": "05f3b88351988ecfad10abe92c0c50e5875c6452d5009a0084cc291551ffcca6",
+      "size": 1593
+     },
+     {
+      "member": "numpy/random/LICENSE.md",
+      "sha256": "103166b62b80443afb9eb3488e052ea06be0cff566b908f199e561fde49af19f",
+      "size": 3511
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/LICENSE.txt",
+      "sha256": "4860083caa0de2ac3292ca98bd074bd8f45d8b32624e37b1e70a240bff61e488",
+      "size": 46794
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+      "sha256": "fbc539f47d0cf83bc61378080fb873d5c14630126cacbfe754035c3926daa5ec",
+      "size": 1018
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+      "sha256": "3f2c1ffa76383a55ae0aac01c9737cd70050dff63e1f026694fbe9d662573c98",
+      "size": 690
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+      "sha256": "e340270d4f64384569a91d546acb5b094d69ce47f0c015db77abb74dc6f815af",
+      "size": 20785
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+      "sha256": "f7b14309e5f54e5022b26448eefd419988ada2aec01d3c1162d84a0ea8f21f2c",
+      "size": 1414
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+      "sha256": "211e7d737d6179a08f791ebb0a99897ce7cd2457410c542876d125576edfe910",
+      "size": 1514
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+      "sha256": "c17011467b4fe6e20fbfbeda4df09e58c2bca5480a063e55735a4000a379aad9",
+      "size": 1543
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+      "sha256": "a85ca13fdf90160b64a0698215868c13b74d835ad0a4e2ba44713b8c5058a056",
+      "size": 1498
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+      "sha256": "a14cc25e10d40a3aa705b7de2fb764a6535d8ee9b2db4e1724900585457dfd55",
+      "size": 2266
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/ma/LICENSE",
+      "sha256": "05f3b88351988ecfad10abe92c0c50e5875c6452d5009a0084cc291551ffcca6",
+      "size": 1593
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/random/LICENSE.md",
+      "sha256": "103166b62b80443afb9eb3488e052ea06be0cff566b908f199e561fde49af19f",
+      "size": 3511
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+      "sha256": "469778be8f33d54e1bcaab28c281cc472916d2d273f835e55bc487d30503face",
+      "size": 2745
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+      "sha256": "0e111337b25494a773106695f0e799f642b8567aaacca4f116a74a8177179156",
+      "size": 2926
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+      "sha256": "e7d4f4fb20358f314210a892ae17351e04993813646f697ec387385ca2a36918",
+      "size": 1154
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+      "sha256": "6f5828a57223d4cc7f8ea505a2623e7b978b242752c1515e355f46ba2cec1800",
+      "size": 1509
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+      "sha256": "9d4098846018319cd68e228ee6220361787f73bccbf00237a85e4fc9621b998f",
+      "size": 1226
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+      "sha256": "268b0ca06759d31ea3ca68dd35f20e877916e927b1c2a835e4592a3c4354b1f9",
+      "size": 332
+     }
+    ]
+   },
+   "mirror": "CREATED",
+   "mirrorObject": "sha256/fbde6962867ee75b48b0ee29b2b9372ec5d617799dbaf38e82dc0596f2f7738a",
+   "package": "numpy",
+   "purl": "pkg:pypi/numpy@2.5.4",
+   "requires": [],
+   "sha256": "fbde6962867ee75b48b0ee29b2b9372ec5d617799dbaf38e82dc0596f2f7738a",
+   "size": 16727283,
+   "uploadTime": "2026-10-10T20:02:53.186780Z",
+   "version": "2.5.4"
+  },
+  {
+   "fileName": "packaging-26.3-py3-none-any.whl",
+   "generation": "1795195308937577",
+   "kind": "wheel",
+   "licence": {
+    "basis": "wheel METADATA License-Expression",
+    "expression": "Apache-2.0 OR BSD-2-Clause",
+    "files": [
+     {
+      "member": "packaging-26.3.dist-info/licenses/LICENSE",
+      "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+      "size": 197
+     },
+     {
+      "member": "packaging-26.3.dist-info/licenses/LICENSE.APACHE",
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "size": 10174
+     },
+     {
+      "member": "packaging-26.3.dist-info/licenses/LICENSE.BSD",
+      "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5",
+      "size": 1344
+     }
+    ]
+   },
+   "mirror": "CREATED",
+   "mirrorObject": "sha256/d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c",
+   "package": "packaging",
+   "purl": "pkg:pypi/packaging@26.3",
+   "requires": [],
+   "requiresNote": "0 lines (stripped text; json record copy-failed)",
+   "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c",
+   "size": 129956,
+   "uploadTime": "2026-08-04T18:15:27.159957Z",
+   "version": "26.3"
+  },
+  {
+   "fileName": "protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl",
+   "generation": null,
+   "generationFrom": "manifests/EXEC-TEMPORAL-PINS-001/20261120T160151Z-e79679c2.json",
+   "kind": "wheel",
+   "licence": {
+    "basis": "derived from wheel METADATA License '3-Clause BSD License' and the hashed licence files",
+    "derived": true,
+    "expression": "BSD-3-Clause",
+    "files": [
+     {
+      "member": "protobuf-7.36.2.dist-info/LICENSE",
+      "sha256": "6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d",
+      "size": 1732
+     }
+    ]
+   },
+   "mirror": "EXISTS_UNVERIFIED",
+   "mirrorObject": "sha256/89f23aa53c24553a2416fd4fd1ec06f74fa42b14b546d8883128813f775bbfd2",
+   "package": "protobuf",
+   "purl": "pkg:pypi/protobuf@7.36.2",
+   "requires": [],
+   "sha256": "89f23aa53c24553a2416fd4fd1ec06f74fa42b14b546d8883128813f775bbfd2",
+   "size": 343223,
+   "uploadTime": "2026-09-17T20:07:54.931655Z",
+   "version": "7.36.2"
+  }
+ ],
+ "closureBasis": "computed offline from each wheel's METADATA Requires-Dist (R10 mirror reads) with the fetcher's marker evaluation for CPython 3.12.14 on Linux x86_64",
+ "converterCompatibility": "not stated by the artifacts; proven by EXEC-ML-001's numeric-equivalence test against onnxruntime 1.32.0 before selectable",
+ "dossier": "EXEC-ML-ADOPT-PINS-001",
+ "evidenceState": "PACKET_PUBLISHED",
+ "mirror": {
+  "bucket": "harness-onion-artifact-mirror",
+  "manifests": [
+   {
+    "entries": 15,
+    "object": "manifests/EXEC-ML-ADOPT-PINS-001/20261120T172142Z-06e4d801.json",
+    "readBack": "read back ok 15/15 by R10's mirror-read job; the 2 objects the bucket already held (protobuf, typing-extensions) were accepted through the Temporal manifest's generations",
+    "sha256": "1633b332b0416ad52800439d84d0093d77f52c5af50a14dcde6c5069985f0c0d"
+   }
+  ],
+  "objectPrefix": "sha256/"
+ },
+ "moduleId": "planeon.onnx",
+ "pinnedAt": "2026-11-20T17:21:42Z",
+ "platform": "linux/amd64",
+ "python": "CPython 3.12.14 on manylinux x86_64; wheel tags cp310-abi3, cp312-cp312, py2.py3-none, py3-none",
+ "quarantine": {
+  "decisionRef": "OQ-6 (owner 2026-11-20 18:39, '7 days + security exemption (Recommended)'), recorded as a decision in lock 74 or 75",
+  "exemption": {
+   "kind": "SECURITY_UPDATE",
+   "used": false
+  },
+  "minimumDays": 7,
+  "policyItem": "SUPPLY-QUARANTINE-001",
+  "source": "OWNER_DECISION"
+ },
+ "role": "BASELINE",
+ "selectable": false,
+ "sharedWithOtherDossier": [
+  "numpy",
+  "protobuf"
+ ],
+ "version": "1.32.0"
+}

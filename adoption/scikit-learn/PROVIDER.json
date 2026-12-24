@@ -1,0 +1,762 @@
+{
+ "closure": [
+  {
+   "fileName": "scikit_learn-1.9.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+   "generation": "1795195306980441",
+   "kind": "wheel",
+   "licence": {
+    "basis": "derived: the wheel METADATA License-Expression 'BSD-3-Clause', widened by the headers and texts of its own members: BSD-2-Clause (sklearn/externals/_packaging/version.py and _structures.py), MIT (sklearn/externals/_arff.py, array_api_compat, array_api_extra, and a pytest part in sklearn/utils/_testing.py), Apache-2.0 (a class in sklearn/model_selection/_split.py), PSF-2.0 (sklearn/utils/_pprint.py), BSD-3-Clause of other holders (liblinear and libsvm under sklearn/svm/src), CC-BY-2.0 (china.jpg and flower.jpg in sklearn/datasets/images, by that folder's README.txt), CC-BY-NC-SA-4.0 (a non-commercial term) and CC0-1.0 (test data in sklearn/datasets/tests/data/openml/id_42074 and id_42585, by the licence field of each data set's description there), and GPL-3.0-or-later WITH GCC-exception-3.1 (scikit_learn.libs/libgomp-e985bcbb.so.1.0.0, which scikit_learn-1.9.1.dist-info/licenses/COPYING names 'GCC runtime library' with the exception's text; the identifier is the one numpy's LICENSE.txt gives the same library family)",
+    "derived": true,
+    "expression": "BSD-3-Clause AND BSD-2-Clause AND MIT AND Apache-2.0 AND PSF-2.0 AND CC-BY-2.0 AND CC-BY-NC-SA-4.0 AND CC0-1.0 AND GPL-3.0-or-later WITH GCC-exception-3.1",
+    "files": [
+     {
+      "member": "sklearn/externals/array_api_compat/LICENSE",
+      "sha256": "4ffd978e3fa18d058d98c66771cfea7ed634aaf7023cf9612b8b55eee9a8f0fe",
+      "size": 1097
+     },
+     {
+      "member": "sklearn/externals/array_api_extra/LICENSE",
+      "sha256": "58494398fe147fdce76a68b2decd4c08ce3a1ea237b6d6785001c15f822c6ed6",
+      "size": 1097
+     },
+     {
+      "member": "scikit_learn-1.9.1.dist-info/licenses/COPYING",
+      "sha256": "8752dfe82d4a768e76ee309b202e7b33906d1ea9004d68cc61564391cc6b1a96",
+      "size": 5078
+     },
+     {
+      "member": "sklearn/svm/src/liblinear/COPYRIGHT",
+      "sha256": "36f048db5651dd450f03e513016b77036cc99a44a66b2fdcecf4f6418657e0e1",
+      "size": 1486
+     }
+    ]
+   },
+   "mirror": "CREATED",
+   "mirrorObject": "sha256/e5d7b18a5b9dca241a74695f3275fa4c895a9dadc72b3d8df5fa9d1083c9b83e",
+   "package": "scikit-learn",
+   "purl": "pkg:pypi/scikit-learn@1.9.1",
+   "requires": [
+    {
+     "met": true,
+     "package": "numpy",
+     "pinned": "2.5.4",
+     "requirement": "numpy>=1.24.1"
+    },
+    {
+     "met": true,
+     "package": "scipy",
+     "pinned": "1.18.1",
+     "requirement": "scipy>=1.10.0"
+    },
+    {
+     "met": true,
+     "package": "joblib",
+     "pinned": "1.6.0",
+     "requirement": "joblib>=1.4.0"
+    },
+    {
+     "met": true,
+     "package": "narwhals",
+     "pinned": "2.28.0",
+     "requirement": "narwhals>=2.0.1"
+    },
+    {
+     "met": true,
+     "package": "threadpoolctl",
+     "pinned": "3.8.0",
+     "requirement": "threadpoolctl>=3.5.0"
+    }
+   ],
+   "sha256": "e5d7b18a5b9dca241a74695f3275fa4c895a9dadc72b3d8df5fa9d1083c9b83e",
+   "size": 9166043,
+   "uploadTime": "2026-09-10T18:32:49.343566Z",
+   "version": "1.9.1"
+  },
+  {
+   "fileName": "skl2onnx-1.20.0-py3-none-any.whl",
+   "generation": "1795195309149748",
+   "kind": "wheel",
+   "licence": {
+    "basis": "derived from wheel METADATA License 'Apache License v2.0' and its licence classifier and the hashed licence files",
+    "derived": true,
+    "expression": "Apache-2.0",
+    "files": [
+     {
+      "member": "skl2onnx-1.20.0.dist-info/licenses/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+     },
+     {
+      "member": "skl2onnx-1.20.0.dist-info/licenses/NOTICE",
+      "sha256": "9166b51d1bff87da1da1b097ffa8b3583b3d77547398cc63a2a8dbe31f3baf14",
+      "size": 180
+     }
+    ]
+   },
+   "mirror": "CREATED",
+   "mirrorObject": "sha256/30cac34803d1776c14b336ae945e48ef28debfc339215acde1cc04b963ed3f7b",
+   "package": "skl2onnx",
+   "purl": "pkg:pypi/skl2onnx@1.20.0",
+   "requires": [
+    {
+     "met": true,
+     "package": "onnx",
+     "pinned": "1.23.2",
+     "requirement": "onnx>=1.2.1"
+    },
+    {
+     "met": true,
+     "package": "scikit-learn",
+     "pinned": "1.9.1",
+     "requirement": "scikit-learn>=1.1"
+    }
+   ],
+   "sha256": "30cac34803d1776c14b336ae945e48ef28debfc339215acde1cc04b963ed3f7b",
+   "size": 317169,
+   "uploadTime": "2026-01-30T10:52:05.824437Z",
+   "version": "1.20.0"
+  },
+  {
+   "bundledNoticeFiles": [
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/LICENSE.txt",
+     "sha256": "4860083caa0de2ac3292ca98bd074bd8f45d8b32624e37b1e70a240bff61e488",
+     "size": 46794
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+     "sha256": "fbc539f47d0cf83bc61378080fb873d5c14630126cacbfe754035c3926daa5ec",
+     "size": 1018
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+     "sha256": "3f2c1ffa76383a55ae0aac01c9737cd70050dff63e1f026694fbe9d662573c98",
+     "size": 690
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+     "sha256": "e340270d4f64384569a91d546acb5b094d69ce47f0c015db77abb74dc6f815af",
+     "size": 20785
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+     "sha256": "f7b14309e5f54e5022b26448eefd419988ada2aec01d3c1162d84a0ea8f21f2c",
+     "size": 1414
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+     "sha256": "211e7d737d6179a08f791ebb0a99897ce7cd2457410c542876d125576edfe910",
+     "size": 1514
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+     "sha256": "c17011467b4fe6e20fbfbeda4df09e58c2bca5480a063e55735a4000a379aad9",
+     "size": 1543
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+     "sha256": "a85ca13fdf90160b64a0698215868c13b74d835ad0a4e2ba44713b8c5058a056",
+     "size": 1498
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+     "sha256": "a14cc25e10d40a3aa705b7de2fb764a6535d8ee9b2db4e1724900585457dfd55",
+     "size": 2266
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/ma/LICENSE",
+     "sha256": "05f3b88351988ecfad10abe92c0c50e5875c6452d5009a0084cc291551ffcca6",
+     "size": 1593
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/random/LICENSE.md",
+     "sha256": "103166b62b80443afb9eb3488e052ea06be0cff566b908f199e561fde49af19f",
+     "size": 3511
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+     "sha256": "469778be8f33d54e1bcaab28c281cc472916d2d273f835e55bc487d30503face",
+     "size": 2745
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+     "sha256": "0e111337b25494a773106695f0e799f642b8567aaacca4f116a74a8177179156",
+     "size": 2926
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+     "sha256": "e7d4f4fb20358f314210a892ae17351e04993813646f697ec387385ca2a36918",
+     "size": 1154
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+     "sha256": "6f5828a57223d4cc7f8ea505a2623e7b978b242752c1515e355f46ba2cec1800",
+     "size": 1509
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+     "sha256": "9d4098846018319cd68e228ee6220361787f73bccbf00237a85e4fc9621b998f",
+     "size": 1226
+    },
+    {
+     "member": "numpy-2.5.4.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+     "sha256": "268b0ca06759d31ea3ca68dd35f20e877916e927b1c2a835e4592a3c4354b1f9",
+     "size": 332
+    },
+    {
+     "member": "numpy/_core/include/numpy/random/LICENSE.txt",
+     "sha256": "fbc539f47d0cf83bc61378080fb873d5c14630126cacbfe754035c3926daa5ec",
+     "size": 1018
+    },
+    {
+     "member": "numpy/ma/LICENSE",
+     "sha256": "05f3b88351988ecfad10abe92c0c50e5875c6452d5009a0084cc291551ffcca6",
+     "size": 1593
+    },
+    {
+     "member": "numpy/random/LICENSE.md",
+     "sha256": "103166b62b80443afb9eb3488e052ea06be0cff566b908f199e561fde49af19f",
+     "size": 3511
+    }
+   ],
+   "fileName": "numpy-2.5.4-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+   "generation": "1795195307270305",
+   "kind": "wheel",
+   "licence": {
+    "basis": "derived: the wheel METADATA License-Expression 'BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0', widened by what this wheel holds: its numpy-2.5.4.dist-info/licenses/LICENSE.txt (46,794 B, sha256 4860083caa0de2ac3292ca98bd074bd8f45d8b32624e37b1e70a240bff61e488) says by its 'License:' fields that this binary distribution bundles OpenBLAS BSD-3-Clause, LAPACK (inside OpenBLAS) BSD-3-Clause-Open-MPI, GCC runtime library (libgfortran) GPL-3.0-or-later WITH GCC-exception-3.1, libquadmath LGPL-2.1-or-later; and its member numpy/_utils/_pep440.py carries a BSD-2-Clause header",
+    "derived": true,
+    "expression": "BSD-3-Clause AND BSD-2-Clause AND BSD-3-Clause-Open-MPI AND 0BSD AND MIT AND Zlib AND CC0-1.0 AND GPL-3.0-or-later WITH GCC-exception-3.1 AND LGPL-2.1-or-later",
+    "files": [
+     {
+      "member": "numpy/_core/include/numpy/random/LICENSE.txt",
+      "sha256": "fbc539f47d0cf83bc61378080fb873d5c14630126cacbfe754035c3926daa5ec",
+      "size": 1018
+     },
+     {
+      "member": "numpy/ma/LICENSE",
+      "sha256": "05f3b88351988ecfad10abe92c0c50e5875c6452d5009a0084cc291551ffcca6",
+      "size": 1593
+     },
+     {
+      "member": "numpy/random/LICENSE.md",
+      "sha256": "103166b62b80443afb9eb3488e052ea06be0cff566b908f199e561fde49af19f",
+      "size": 3511
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/LICENSE.txt",
+      "sha256": "4860083caa0de2ac3292ca98bd074bd8f45d8b32624e37b1e70a240bff61e488",
+      "size": 46794
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+      "sha256": "fbc539f47d0cf83bc61378080fb873d5c14630126cacbfe754035c3926daa5ec",
+      "size": 1018
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+      "sha256": "3f2c1ffa76383a55ae0aac01c9737cd70050dff63e1f026694fbe9d662573c98",
+      "size": 690
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+      "sha256": "e340270d4f64384569a91d546acb5b094d69ce47f0c015db77abb74dc6f815af",
+      "size": 20785
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+      "sha256": "f7b14309e5f54e5022b26448eefd419988ada2aec01d3c1162d84a0ea8f21f2c",
+      "size": 1414
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+      "sha256": "211e7d737d6179a08f791ebb0a99897ce7cd2457410c542876d125576edfe910",
+      "size": 1514
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+      "sha256": "c17011467b4fe6e20fbfbeda4df09e58c2bca5480a063e55735a4000a379aad9",
+      "size": 1543
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+      "sha256": "a85ca13fdf90160b64a0698215868c13b74d835ad0a4e2ba44713b8c5058a056",
+      "size": 1498
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+      "sha256": "a14cc25e10d40a3aa705b7de2fb764a6535d8ee9b2db4e1724900585457dfd55",
+      "size": 2266
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/ma/LICENSE",
+      "sha256": "05f3b88351988ecfad10abe92c0c50e5875c6452d5009a0084cc291551ffcca6",
+      "size": 1593
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/random/LICENSE.md",
+      "sha256": "103166b62b80443afb9eb3488e052ea06be0cff566b908f199e561fde49af19f",
+      "size": 3511
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+      "sha256": "469778be8f33d54e1bcaab28c281cc472916d2d273f835e55bc487d30503face",
+      "size": 2745
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+      "sha256": "0e111337b25494a773106695f0e799f642b8567aaacca4f116a74a8177179156",
+      "size": 2926
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+      "sha256": "e7d4f4fb20358f314210a892ae17351e04993813646f697ec387385ca2a36918",
+      "size": 1154
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+      "sha256": "6f5828a57223d4cc7f8ea505a2623e7b978b242752c1515e355f46ba2cec1800",
+      "size": 1509
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+      "sha256": "9d4098846018319cd68e228ee6220361787f73bccbf00237a85e4fc9621b998f",
+      "size": 1226
+     },
+     {
+      "member": "numpy-2.5.4.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+      "sha256": "268b0ca06759d31ea3ca68dd35f20e877916e927b1c2a835e4592a3c4354b1f9",
+      "size": 332
+     }
+    ]
+   },
+   "mirror": "CREATED",
+   "mirrorObject": "sha256/fbde6962867ee75b48b0ee29b2b9372ec5d617799dbaf38e82dc0596f2f7738a",
+   "package": "numpy",
+   "purl": "pkg:pypi/numpy@2.5.4",
+   "requires": [],
+   "sha256": "fbde6962867ee75b48b0ee29b2b9372ec5d617799dbaf38e82dc0596f2f7738a",
+   "size": 16727283,
+   "uploadTime": "2026-10-10T20:02:53.186780Z",
+   "version": "2.5.4"
+  },
+  {
+   "bundledNoticeFiles": [
+    {
+     "member": "scipy-1.18.1.dist-info/LICENSE.txt",
+     "sha256": "17e7db9ffa4913121fa2df484633a362456a482da736c99db4711a98473770ea",
+     "size": 46845
+    },
+    {
+     "member": "scipy/_lib/_uarray/LICENSE",
+     "sha256": "c80c39b5fce06ba4897e14e0b0a88b54458334d951eb1361402ffad2cfb863b4",
+     "size": 1514
+    },
+    {
+     "member": "scipy/fft/_duccfft/LICENSE.md",
+     "sha256": "c254b2b5fd30ae3c89d36ba061730563b9760fca04f1b746a1b2c3157da2c789",
+     "size": 1498
+    },
+    {
+     "member": "scipy/integrate/LICENSE_DOP",
+     "sha256": "ed9bf58c6d74d3fad9d92d1d67d9bff8141d8ab60de784516b0711364fd43357",
+     "size": 3572
+    },
+    {
+     "member": "scipy/spatial/qhull_src/COPYING_QHULL.txt",
+     "sha256": "106d55c931fd6a84822e5345d900273d059f1c27310d02567ccb313c5d18c55d",
+     "size": 1720
+    }
+   ],
+   "fileName": "scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+   "generation": "1795195307804658",
+   "kind": "wheel",
+   "licence": {
+    "basis": "derived: scipy's own text (lines 1-30 of scipy-1.18.1.dist-info/LICENSE.txt, 46,845 B, sha256 17e7db9ffa4913121fa2df484633a362456a482da736c99db4711a98473770ea; read with links cut and e-mail addresses masked, none of them in those lines) equals the BSD-3-Clause body exactly after normalisation (a script compared it with a typed copy of that body, which a reviewer checked against the SPDX text); the other identifiers are the file's own 'License:' fields for the native libraries it says this binary distribution can bundle, depending on the build: OpenBLAS BSD-3-Clause, LAPACK BSD-3-Clause-Open-MPI, GCC runtime library (libgfortran) GPL-3.0-or-later WITH GCC-exception-3.1, libquadmath LGPL-2.1-or-later",
+    "derived": true,
+    "expression": "BSD-3-Clause AND BSD-3-Clause-Open-MPI AND GPL-3.0-or-later WITH GCC-exception-3.1 AND LGPL-2.1-or-later",
+    "files": [
+     {
+      "member": "scipy/_lib/_uarray/LICENSE",
+      "sha256": "c80c39b5fce06ba4897e14e0b0a88b54458334d951eb1361402ffad2cfb863b4",
+      "size": 1514
+     },
+     {
+      "member": "scipy/fft/_duccfft/LICENSE.md",
+      "sha256": "c254b2b5fd30ae3c89d36ba061730563b9760fca04f1b746a1b2c3157da2c789",
+      "size": 1498
+     },
+     {
+      "member": "scipy/integrate/LICENSE_DOP",
+      "sha256": "ed9bf58c6d74d3fad9d92d1d67d9bff8141d8ab60de784516b0711364fd43357",
+      "size": 3572
+     },
+     {
+      "member": "scipy/spatial/qhull_src/COPYING_QHULL.txt",
+      "sha256": "106d55c931fd6a84822e5345d900273d059f1c27310d02567ccb313c5d18c55d",
+      "size": 1720
+     },
+     {
+      "member": "scipy-1.18.1.dist-info/LICENSE.txt",
+      "sha256": "17e7db9ffa4913121fa2df484633a362456a482da736c99db4711a98473770ea",
+      "size": 46845
+     }
+    ]
+   },
+   "mirror": "CREATED",
+   "mirrorObject": "sha256/f55fa87b6c612ecd6b058f167c53231b1d14e412efe361d3d6e38b3631c73218",
+   "package": "scipy",
+   "purl": "pkg:pypi/scipy@1.18.1",
+   "requires": [
+    {
+     "met": true,
+     "package": "numpy",
+     "pinned": "2.5.4",
+     "requirement": "numpy<2.8,>=2.0.0"
+    }
+   ],
+   "sha256": "f55fa87b6c612ecd6b058f167c53231b1d14e412efe361d3d6e38b3631c73218",
+   "size": 35344199,
+   "uploadTime": "2026-08-21T23:24:07.844164Z",
+   "version": "1.18.1"
+  },
+  {
+   "fileName": "joblib-1.6.0-py3-none-any.whl",
+   "generation": "1795195307905387",
+   "kind": "wheel",
+   "licence": {
+    "basis": "wheel METADATA License-Expression",
+    "expression": "BSD-3-Clause",
+    "files": [
+     {
+      "member": "joblib-1.6.0.dist-info/licenses/LICENSE.txt",
+      "sha256": "42612911c1872c5e4b43f6ae0e8ee59467cd350332241cf72ce90640264fae6a",
+      "size": 1527
+     }
+    ]
+   },
+   "mirror": "CREATED",
+   "mirrorObject": "sha256/3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba",
+   "package": "joblib",
+   "purl": "pkg:pypi/joblib@1.6.0",
+   "requires": [
+    {
+     "met": true,
+     "package": "cloudpickle",
+     "pinned": "3.1.2",
+     "requirement": "cloudpickle>=3.0"
+    }
+   ],
+   "sha256": "3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba",
+   "size": 306115,
+   "uploadTime": "2026-08-31T09:39:02.298565Z",
+   "version": "1.6.0"
+  },
+  {
+   "fileName": "narwhals-2.28.0-py3-none-any.whl",
+   "generation": "1795195308088064",
+   "kind": "wheel",
+   "licence": {
+    "basis": "wheel METADATA License-Expression",
+    "expression": "MIT",
+    "files": [
+     {
+      "member": "narwhals-2.28.0.dist-info/licenses/LICENSE.md",
+      "sha256": "811445f30147b8f0c9d444c9025fd528f9532c54b7b83f6e2368473dc91cfdf0",
+      "size": 1082
+     }
+    ]
+   },
+   "mirror": "CREATED",
+   "mirrorObject": "sha256/1f69d6385ec30e2fa6e1fdeb37c562ecabd0f713f6f3e3b58a668c5c9df9567f",
+   "package": "narwhals",
+   "purl": "pkg:pypi/narwhals@2.28.0",
+   "requires": [],
+   "sha256": "1f69d6385ec30e2fa6e1fdeb37c562ecabd0f713f6f3e3b58a668c5c9df9567f",
+   "size": 490591,
+   "uploadTime": "2026-10-27T12:19:31.649735Z",
+   "version": "2.28.0"
+  },
+  {
+   "fileName": "threadpoolctl-3.8.0-py3-none-any.whl",
+   "generation": "1795195308193113",
+   "kind": "wheel",
+   "licence": {
+    "basis": "wheel METADATA License-Expression",
+    "expression": "BSD-3-Clause",
+    "files": [
+     {
+      "member": "threadpoolctl-3.8.0.dist-info/licenses/LICENSE",
+      "sha256": "ecd5f3320c3064582c4ebd53e413d8cd3ee5bb85f039e4137a3e9d3497a43cd4",
+      "size": 1508
+     }
+    ]
+   },
+   "mirror": "CREATED",
+   "mirrorObject": "sha256/f1b49c82704d50f13ffae019c727b0fa4f6791a58f48f06a09c45face1be66da",
+   "package": "threadpoolctl",
+   "purl": "pkg:pypi/threadpoolctl@3.8.0",
+   "requires": [],
+   "sha256": "f1b49c82704d50f13ffae019c727b0fa4f6791a58f48f06a09c45face1be66da",
+   "size": 32091,
+   "uploadTime": "2026-11-05T11:08:49.773212Z",
+   "version": "3.8.0"
+  },
+  {
+   "fileName": "onnx-1.23.2-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+   "generation": "1795195309341166",
+   "kind": "wheel",
+   "licence": {
+    "basis": "wheel METADATA License-Expression",
+    "expression": "Apache-2.0",
+    "files": [
+     {
+      "member": "onnx-1.23.2.dist-info/licenses/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+     },
+     {
+      "member": "onnx-1.23.2.dist-info/licenses/NOTICE",
+      "sha256": "a4a6f2d7c4df16d4478df326169800219a6b4f51ce6f9a86074cc467e8adab28",
+      "size": 2133
+     }
+    ]
+   },
+   "mirror": "CREATED",
+   "mirrorObject": "sha256/7abf381d278f31ac62487fddedc9dd42da842dce94d5d43536836ee3efdf4a2b",
+   "package": "onnx",
+   "purl": "pkg:pypi/onnx@1.23.2",
+   "requires": [
+    {
+     "met": true,
+     "package": "numpy",
+     "pinned": "2.5.4",
+     "requirement": "numpy>=1.23.2"
+    },
+    {
+     "met": true,
+     "package": "protobuf",
+     "pinned": "7.36.2",
+     "requirement": "protobuf>=6.31.1"
+    },
+    {
+     "met": true,
+     "package": "typing-extensions",
+     "pinned": "4.16.0",
+     "requirement": "typing_extensions>=4.7.1"
+    },
+    {
+     "met": true,
+     "package": "ml-dtypes",
+     "pinned": "0.6.0",
+     "requirement": "ml_dtypes>=0.5.4"
+    }
+   ],
+   "sha256": "7abf381d278f31ac62487fddedc9dd42da842dce94d5d43536836ee3efdf4a2b",
+   "size": 8881633,
+   "uploadTime": "2026-10-06T04:25:38.868160Z",
+   "version": "1.23.2"
+  },
+  {
+   "fileName": "cloudpickle-3.1.2-py3-none-any.whl",
+   "generation": "1795195308310811",
+   "kind": "wheel",
+   "licence": {
+    "basis": "derived from wheel METADATA License 'BSD-3-Clause' and its licence classifier and the hashed licence files",
+    "derived": true,
+    "expression": "BSD-3-Clause",
+    "files": [
+     {
+      "member": "cloudpickle-3.1.2.dist-info/licenses/LICENSE",
+      "sha256": "3029ea34173e9fdc233ad315dc6b100bd1ea71f529b1c1af97664a272fdc55f5",
+      "size": 1754
+     }
+    ]
+   },
+   "mirror": "CREATED",
+   "mirrorObject": "sha256/9acb47f6afd73f60dc1df93bb801b472f05ff42fa6c84167d25cb206be1fbf4a",
+   "package": "cloudpickle",
+   "purl": "pkg:pypi/cloudpickle@3.1.2",
+   "requires": [],
+   "sha256": "9acb47f6afd73f60dc1df93bb801b472f05ff42fa6c84167d25cb206be1fbf4a",
+   "size": 22228,
+   "uploadTime": "2025-11-03T09:25:25.534602Z",
+   "version": "3.1.2"
+  },
+  {
+   "fileName": "protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl",
+   "generation": null,
+   "generationFrom": "manifests/EXEC-TEMPORAL-PINS-001/20261120T160151Z-e79679c2.json",
+   "kind": "wheel",
+   "licence": {
+    "basis": "derived from wheel METADATA License '3-Clause BSD License' and the hashed licence files",
+    "derived": true,
+    "expression": "BSD-3-Clause",
+    "files": [
+     {
+      "member": "protobuf-7.36.2.dist-info/LICENSE",
+      "sha256": "6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d",
+      "size": 1732
+     }
+    ]
+   },
+   "mirror": "EXISTS_UNVERIFIED",
+   "mirrorObject": "sha256/89f23aa53c24553a2416fd4fd1ec06f74fa42b14b546d8883128813f775bbfd2",
+   "package": "protobuf",
+   "purl": "pkg:pypi/protobuf@7.36.2",
+   "requires": [],
+   "sha256": "89f23aa53c24553a2416fd4fd1ec06f74fa42b14b546d8883128813f775bbfd2",
+   "size": 343223,
+   "uploadTime": "2026-09-17T20:07:54.931655Z",
+   "version": "7.36.2"
+  },
+  {
+   "fileName": "typing_extensions-4.16.0-py3-none-any.whl",
+   "generation": null,
+   "generationFrom": "manifests/EXEC-TEMPORAL-PINS-001/20261120T160151Z-e79679c2.json",
+   "kind": "wheel",
+   "licence": {
+    "basis": "wheel METADATA License-Expression",
+    "expression": "PSF-2.0",
+    "files": [
+     {
+      "member": "typing_extensions-4.16.0.dist-info/licenses/LICENSE",
+      "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+      "size": 13936
+     }
+    ]
+   },
+   "mirror": "EXISTS_UNVERIFIED",
+   "mirrorObject": "sha256/481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+   "package": "typing-extensions",
+   "purl": "pkg:pypi/typing-extensions@4.16.0",
+   "requires": [],
+   "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+   "size": 45571,
+   "uploadTime": "2026-07-02T08:40:04.659120Z",
+   "version": "4.16.0"
+  },
+  {
+   "fileName": "ml_dtypes-0.6.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+   "generation": "1795195309498025",
+   "kind": "wheel",
+   "licence": {
+    "basis": "wheel METADATA License-Expression",
+    "expression": "Apache-2.0",
+    "files": [
+     {
+      "member": "ml_dtypes-0.6.0.dist-info/licenses/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+     },
+     {
+      "member": "ml_dtypes-0.6.0.dist-info/licenses/LICENSE.eigen",
+      "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+      "size": 16726
+     }
+    ]
+   },
+   "mirror": "CREATED",
+   "mirrorObject": "sha256/3b4a480aa8fd54a1805b8ac10f3f91763926a74f73c0c364c10f9231854f4170",
+   "package": "ml-dtypes",
+   "purl": "pkg:pypi/ml-dtypes@0.6.0",
+   "requires": [
+    {
+     "met": true,
+     "package": "numpy",
+     "pinned": "2.5.4",
+     "requirement": "numpy>=2.0.0"
+    }
+   ],
+   "sha256": "3b4a480aa8fd54a1805b8ac10f3f91763926a74f73c0c364c10f9231854f4170",
+   "size": 409890,
+   "uploadTime": "2026-08-13T14:14:04.248578Z",
+   "version": "0.6.0"
+  }
+ ],
+ "closureBasis": "computed offline from each wheel's METADATA Requires-Dist (R10 mirror reads) with the fetcher's marker evaluation for CPython 3.12.14 on Linux x86_64",
+ "converter": {
+  "declaredSupport": [
+   {
+    "met": true,
+    "package": "onnx",
+    "pinned": "1.23.2",
+    "requirement": "onnx>=1.2.1"
+   },
+   {
+    "met": true,
+    "package": "scikit-learn",
+    "pinned": "1.9.1",
+    "requirement": "scikit-learn>=1.1"
+   }
+  ],
+  "onnxDeclares": [
+   {
+    "met": true,
+    "package": "numpy",
+    "pinned": "2.5.4",
+    "requirement": "numpy>=1.23.2"
+   },
+   {
+    "met": true,
+    "package": "protobuf",
+    "pinned": "7.36.2",
+    "requirement": "protobuf>=6.31.1"
+   },
+   {
+    "met": true,
+    "package": "typing-extensions",
+    "pinned": "4.16.0",
+    "requirement": "typing_extensions>=4.7.1"
+   },
+   {
+    "met": true,
+    "package": "ml-dtypes",
+    "pinned": "0.6.0",
+    "requirement": "ml_dtypes>=0.5.4"
+   }
+  ],
+  "package": "skl2onnx",
+  "servingRuntime": {
+   "compatibility": "not stated by the artifacts; proven by EXEC-ML-001's numeric-equivalence test against onnxruntime 1.32.0 before selectable",
+   "package": "onnxruntime",
+   "version": "1.32.0"
+  },
+  "use": "signing time only (OQ-5)",
+  "version": "1.20.0"
+ },
+ "dossier": "EXEC-ML-ADOPT-PINS-001",
+ "evidenceState": "PACKET_PUBLISHED",
+ "mirror": {
+  "bucket": "harness-onion-artifact-mirror",
+  "manifests": [
+   {
+    "entries": 15,
+    "object": "manifests/EXEC-ML-ADOPT-PINS-001/20261120T172142Z-06e4d801.json",
+    "readBack": "read back ok 15/15 by R10's mirror-read job; the 2 objects the bucket already held (protobuf, typing-extensions) were accepted through the Temporal manifest's generations",
+    "sha256": "1633b332b0416ad52800439d84d0093d77f52c5af50a14dcde6c5069985f0c0d"
+   }
+  ],
+  "objectPrefix": "sha256/"
+ },
+ "moduleId": "planeon.sklearn",
+ "pinnedAt": "2026-11-20T17:21:42Z",
+ "platform": "linux/amd64",
+ "python": "CPython 3.12.14 on manylinux x86_64; wheel tags cp310-abi3, cp312-abi3, cp312-cp312, py3-none",
+ "quarantine": {
+  "decisionRef": "OQ-6 (owner 2026-11-20 18:39, '7 days + security exemption (Recommended)'), recorded as a decision in lock 74 or 75",
+  "exemption": {
+   "kind": "SECURITY_UPDATE",
+   "used": false
+  },
+  "minimumDays": 7,
+  "policyItem": "SUPPLY-QUARANTINE-001",
+  "source": "OWNER_DECISION"
+ },
+ "role": "BASELINE",
+ "selectable": false,
+ "sharedWithOtherDossier": [
+  "numpy",
+  "protobuf"
+ ],
+ "version": "1.9.1"
+}

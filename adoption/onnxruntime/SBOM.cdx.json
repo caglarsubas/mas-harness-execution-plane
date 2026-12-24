@@ -1,0 +1,182 @@
+{
+ "bomFormat": "CycloneDX",
+ "components": [
+  {
+   "bom-ref": "99e1074c4b2197accd5073052a465361be17b89c093b8ffb6e6bd8f986c52df8",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "99e1074c4b2197accd5073052a465361be17b89c093b8ffb6e6bd8f986c52df8"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "MIT AND Apache-2.0 AND BSD-3-Clause AND BSD-2-Clause AND BSL-1.0 AND Zlib AND GPL-3.0-or-later WITH GCC-exception-3.1 AND MPL-2.0 AND curl"
+    }
+   ],
+   "name": "onnxruntime-1.32.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+   "properties": [
+    {
+     "name": "planeon:size",
+     "value": "27780211"
+    },
+    {
+     "name": "planeon:mirrorObject",
+     "value": "sha256/99e1074c4b2197accd5073052a465361be17b89c093b8ffb6e6bd8f986c52df8"
+    },
+    {
+     "name": "planeon:uploadTime",
+     "value": "2026-11-13T11:06:19.734526Z"
+    }
+   ],
+   "purl": "pkg:pypi/onnxruntime@1.32.0",
+   "type": "library",
+   "version": "1.32.0"
+  },
+  {
+   "bom-ref": "7634f50c427838bb021c2d66a3d1168e9d199b0607e6329399f04846d42e20b4",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "7634f50c427838bb021c2d66a3d1168e9d199b0607e6329399f04846d42e20b4"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "Apache-2.0"
+    }
+   ],
+   "name": "flatbuffers-25.12.19-py2.py3-none-any.whl",
+   "properties": [
+    {
+     "name": "planeon:size",
+     "value": "26661"
+    },
+    {
+     "name": "planeon:mirrorObject",
+     "value": "sha256/7634f50c427838bb021c2d66a3d1168e9d199b0607e6329399f04846d42e20b4"
+    },
+    {
+     "name": "planeon:uploadTime",
+     "value": "2025-12-19T23:16:13.622515Z"
+    }
+   ],
+   "purl": "pkg:pypi/flatbuffers@25.12.19",
+   "type": "library",
+   "version": "25.12.19"
+  },
+  {
+   "bom-ref": "fbde6962867ee75b48b0ee29b2b9372ec5d617799dbaf38e82dc0596f2f7738a",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "fbde6962867ee75b48b0ee29b2b9372ec5d617799dbaf38e82dc0596f2f7738a"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause AND BSD-2-Clause AND BSD-3-Clause-Open-MPI AND 0BSD AND MIT AND Zlib AND CC0-1.0 AND GPL-3.0-or-later WITH GCC-exception-3.1 AND LGPL-2.1-or-later"
+    }
+   ],
+   "name": "numpy-2.5.4-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+   "properties": [
+    {
+     "name": "planeon:size",
+     "value": "16727283"
+    },
+    {
+     "name": "planeon:mirrorObject",
+     "value": "sha256/fbde6962867ee75b48b0ee29b2b9372ec5d617799dbaf38e82dc0596f2f7738a"
+    },
+    {
+     "name": "planeon:uploadTime",
+     "value": "2026-10-10T20:02:53.186780Z"
+    }
+   ],
+   "purl": "pkg:pypi/numpy@2.5.4",
+   "type": "library",
+   "version": "2.5.4"
+  },
+  {
+   "bom-ref": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "Apache-2.0 OR BSD-2-Clause"
+    }
+   ],
+   "name": "packaging-26.3-py3-none-any.whl",
+   "properties": [
+    {
+     "name": "planeon:size",
+     "value": "129956"
+    },
+    {
+     "name": "planeon:mirrorObject",
+     "value": "sha256/d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+    },
+    {
+     "name": "planeon:uploadTime",
+     "value": "2026-08-04T18:15:27.159957Z"
+    }
+   ],
+   "purl": "pkg:pypi/packaging@26.3",
+   "type": "library",
+   "version": "26.3"
+  },
+  {
+   "bom-ref": "89f23aa53c24553a2416fd4fd1ec06f74fa42b14b546d8883128813f775bbfd2",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "89f23aa53c24553a2416fd4fd1ec06f74fa42b14b546d8883128813f775bbfd2"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause"
+    }
+   ],
+   "name": "protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl",
+   "properties": [
+    {
+     "name": "planeon:size",
+     "value": "343223"
+    },
+    {
+     "name": "planeon:mirrorObject",
+     "value": "sha256/89f23aa53c24553a2416fd4fd1ec06f74fa42b14b546d8883128813f775bbfd2"
+    },
+    {
+     "name": "planeon:uploadTime",
+     "value": "2026-09-17T20:07:54.931655Z"
+    }
+   ],
+   "purl": "pkg:pypi/protobuf@7.36.2",
+   "type": "library",
+   "version": "7.36.2"
+  }
+ ],
+ "metadata": {
+  "component": {
+   "name": "planeon.onnx",
+   "type": "library",
+   "version": "1.32.0"
+  },
+  "properties": [
+   {
+    "name": "planeon:platform",
+    "value": "linux/amd64"
+   }
+  ],
+  "timestamp": "2026-11-20T17:21:42Z"
+ },
+ "serialNumber": "urn:uuid:d603ada6-dea0-574d-8b9e-1d28f2536452",
+ "specVersion": "1.6",
+ "version": 1
+}

@@ -1,0 +1,1 @@
+{"agentId":"agent.path","questions":[],"schemaVersion":"harness.planeon.ai/workflow/v1alpha1","steps":[{"from":["task.text"],"kind":"FIXED","name":"pass-on","onFailure":"FAIL","operation":"PASS_ON"}],"version":"1.0.0","workflowId":"workflow.pass-on"}

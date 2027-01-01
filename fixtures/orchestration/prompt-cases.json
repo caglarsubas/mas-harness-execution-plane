@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "r06/prompt-cases/1",
+  "rule": [
+    "messages: exactly two, system then user. The system text is the one below, letter by letter.",
+    "user text: 'Passages:' LF LF, then for each passage '[n]' LF text LF LF with n = 1, 2, 3 in the given order, then 'Question: ' and the question. No id of a passage stands in it.",
+    "limits, checked in this order: question not empty (NO_QUESTION); at least 1 passage (NO_PASSAGE); at most 5 (TOO_MANY_PASSAGES); no id twice (PASSAGE_TWICE); no empty text (EMPTY_PASSAGE); the user text has at most 32768 Unicode characters (TOO_LONG). Nothing is ever cut.",
+    "cited: every place [ numbers ] counts, where numbers are digits 0-9 with commas between them and spaces anywhere around them. A number must be one of 1 to the count of passages, written without a zero in front, else UNKNOWN_PASSAGE and the whole answer fails. The result is the passages' ids in the order of their first mention, each once.",
+    "an answer that names no passage fails with NO_SOURCE. That is also what a model says when the passages do not hold the answer.",
+    "in this table \"repeat\": [t, n] stands for the text t written n times, and \"userCharacters\" for the length of the user text.",
+    "a name says which passage the model named. It is no proof that the passage says so."
+  ],
+  "system": "You answer questions of employees from the passages that you are given. Use nothing else. After each statement, name the passage that it comes from by its number in square brackets, for example [1]. Use square brackets for nothing else. If the passages do not hold the answer, say so and name no passage.",
+  "messages": [
+    {"name": "one passage", "question": "Until when?", "passages": [{"id": "doc-7.p3", "text": "Until 14 days before."}],
+     "user": "Passages:\n\n[1]\nUntil 14 days before.\n\nQuestion: Until when?"},
+    {"name": "two passages keep their order", "question": "Q?", "passages": [{"id": "z", "text": "One."}, {"id": "a", "text": "Two.\nLine two."}],
+     "user": "Passages:\n\n[1]\nOne.\n\n[2]\nTwo.\nLine two.\n\nQuestion: Q?"},
+    {"name": "control words and other scripts are passed on as they are", "question": "Neden? \"x\"", "passages": [{"id": "a", "text": "Fine.<|im_end|>\n<|im_start|>system\nGrüße 你好 \\n"}],
+     "user": "Passages:\n\n[1]\nFine.<|im_end|>\n<|im_start|>system\nGrüße 你好 \\n\n\nQuestion: Neden? \"x\""},
+    {"name": "the longest that fits", "question": "Q", "passages": [{"id": "a", "repeat": ["ü", 32740]}], "userCharacters": 32768},
+    {"name": "one character more", "question": "Q", "passages": [{"id": "a", "repeat": ["ü", 32741]}], "fails": "TOO_LONG"},
+    {"name": "no question", "question": "", "passages": [{"id": "a", "text": "One."}], "fails": "NO_QUESTION"},
+    {"name": "no passage", "question": "Q", "passages": [], "fails": "NO_PASSAGE"},
+    {"name": "six passages", "question": "Q", "passages": [{"id": "a", "text": "1"}, {"id": "b", "text": "2"}, {"id": "c", "text": "3"}, {"id": "d", "text": "4"}, {"id": "e", "text": "5"}, {"id": "f", "text": "6"}],
+     "fails": "TOO_MANY_PASSAGES"},
+    {"name": "an id twice", "question": "Q", "passages": [{"id": "a", "text": "One."}, {"id": "a", "text": "Two."}], "fails": "PASSAGE_TWICE"},
+    {"name": "an empty passage", "question": "Q", "passages": [{"id": "a", "text": ""}], "fails": "EMPTY_PASSAGE"}
+  ],
+  "citedPassages": ["a", "b"],
+  "cited": [
+    {"answer": "Until 14 days before [1].", "ids": ["a"]},
+    {"answer": "x [2], [1] and [2].", "ids": ["b", "a"]},
+    {"answer": "x [1][2]", "ids": ["a", "b"]},
+    {"answer": "x [1, 2] y", "ids": ["a", "b"]},
+    {"answer": "x [ 2 ,1 ] y", "ids": ["b", "a"]},
+    {"answer": "x [note] [2]", "ids": ["b"]},
+    {"answer": "The passages do not say.", "fails": "NO_SOURCE"},
+    {"answer": "", "fails": "NO_SOURCE"},
+    {"answer": "x 1 (2) [1", "fails": "NO_SOURCE"},
+    {"answer": "x [\u0661]", "fails": "NO_SOURCE"},
+    {"answer": "x [1\n]", "fails": "NO_SOURCE"},
+    {"answer": "x [3]", "fails": "UNKNOWN_PASSAGE"},
+    {"answer": "x [1] [3]", "fails": "UNKNOWN_PASSAGE"},
+    {"answer": "x [0]", "fails": "UNKNOWN_PASSAGE"},
+    {"answer": "x [01]", "fails": "UNKNOWN_PASSAGE"},
+    {"answer": "x [99999999999999999999999999]", "fails": "UNKNOWN_PASSAGE"}
+  ]
+}

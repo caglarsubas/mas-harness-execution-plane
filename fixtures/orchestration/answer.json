@@ -1,0 +1,1 @@
+{"agentId":"agent.path","questions":[],"schemaVersion":"harness.planeon.ai/workflow/v1alpha1","steps":[{"from":["task.text"],"kind":"ANSWER","name":"answer","onFailure":"FAIL"}],"version":"1.0.0","workflowId":"workflow.answer"}
